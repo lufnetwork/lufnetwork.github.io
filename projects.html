@@ -39,6 +39,22 @@
         .plan-card { background: white; border: 1px solid #e2e8f0; border-radius: 8px; padding: 20px; margin-bottom: 20px; box-shadow: 0 2px 4px rgba(0,0,0,0.01); }
         .plan-meta { display: flex; justify-content: space-between; font-size: 12.5px; color: #718096; font-weight: bold; text-transform: uppercase; margin-bottom: 10px; border-bottom: 1px dashed #edf2f7; padding-bottom: 8px; }
         .plan-title { font-size: 16px; font-weight: 700; color: #2d3748; margin: 0 0 8px 0; }
+    /* 📱 MOBILE RESPONSIVE RULES (ANDROID & PHONES <= 768PX) */
+@media (max-width: 768px) {
+    .container { padding: 12px; overflow-x: hidden; }
+    .header-block { flex-direction: column; align-items: flex-start; gap: 12px; }
+    .branding-group { flex-wrap: wrap; gap: 10px; }
+    .brand-title { font-size: 19px; }
+    .secretariat-contact { text-align: left; width: 100%; border-top: 1px solid #e2e8f0; padding-top: 8px; }
+    .main-nav { padding: 0.75rem 1rem; }
+    .nav-links { flex-wrap: wrap; gap: 0.65rem 1rem; }
+    .nav-links a { font-size: 0.9rem; }
+    .sync-banner { padding: 16px; gap: 12px; }
+    .sync-info { min-width: 100%; }
+    .download-btn { width: 100%; justify-content: center; }
+    .plan-card { padding: 15px; }
+    .plan-meta { flex-wrap: wrap; gap: 6px; }
+}    
     </style>
 </head>
 <body>
