@@ -94,10 +94,19 @@
         .diagram-node p { font-size: 0.85rem; color: var(--text-muted); line-height: 1.5; }
         .pillar-tag { margin-top: 10px; padding-top: 8px; border-top: 1px solid #eeeeee; font-size: 0.75rem; font-weight: 600; color: #475569; }
 
-        @media (max-width: 768px) {
-            .diagram-node, .diagram-node.board-node { width: 100%; }
-            .secretariat-contact { border-left: none; padding-left: 0; text-align: left; }
-        }
+      @media (max-width: 768px) {
+    body { padding: 0 10px; overflow-x: hidden; }
+    .institutional-header { padding: 1rem; gap: 1rem; flex-direction: column; align-items: flex-start; }
+    .identity-brand { flex-wrap: wrap; gap: 0.75rem; }
+    .branding-text { font-size: 1.2rem; }
+    .secretariat-contact { border-left: none; border-top: 2px solid var(--border-color); padding-left: 0; padding-top: 0.75rem; text-align: left; width: 100%; }
+    .main-nav { padding: 0.75rem 1rem; }
+    .nav-links { gap: 0.65rem 1rem; }
+    .nav-links a { font-size: 0.9rem; }
+    .content-card-box { padding: 18px 14px; margin-bottom: 24px; }
+    .diagram-node, .diagram-node.board-node { width: 100%; }
+    img, iframe { max-width: 100%; height: auto; }
+}
     </style>
 </head>
 <body>
