@@ -73,6 +73,19 @@ body {
 
 /* --- CONTENT CARD CONTAINER --- */
 .content-card-box { background-color: #ffffff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 35px; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.02); margin-bottom: 40px; }
+/* 📱 MOBILE RESPONSIVE RULES (ANDROID & PHONES <= 768PX) */
+@media (max-width: 768px) {
+    body { padding: 0 10px; overflow-x: hidden; }
+    .institutional-header { padding: 1rem; gap: 1rem; flex-direction: column; align-items: flex-start; }
+    .identity-brand { flex-wrap: wrap; gap: 0.75rem; }
+    .branding-text { font-size: 1.25rem; }
+    .secretariat-contact { text-align: left; border-left: none; border-top: 2px solid var(--border-color); padding-left: 0; padding-top: 0.75rem; width: 100%; }
+    .main-nav { padding: 0.75rem 1rem; }
+    .nav-links { flex-wrap: wrap; gap: 0.65rem 1rem; }
+    .nav-links a { font-size: 0.9rem; }
+    .content-card-box { padding: 18px 14px; margin-bottom: 24px; }
+    img, iframe { max-width: 100%; height: auto; }
+}        
     </style>
 </head>
 <body>
