@@ -139,7 +139,7 @@
               <option value="General Inquiry">General Inquiry</option>
             </select>
             <textarea name="message" placeholder="Message" required></textarea>
-            <input type="url" name="document_link" placeholder="Optional: Link to Document / Concept Note (Google Drive, Dropbox, etc.)">
+            <input type="text" name="document_link" placeholder="Optional: Link to Document / Concept Note (Google Drive, Dropbox, etc.)">
             <button type="submit" class="submit-btn">Submit</button>
             <div id="form-result"></div>
           </form>
@@ -181,43 +181,6 @@
     </footer>
 </div>
 
-<script>
-      const form = document.getElementById('luf-contact-form');
-      const result = document.getElementById('form-result');
 
-      form.addEventListener('submit', function(e) {
-        e.preventDefault();
-        const formData = new FormData(form);
-        const object = Object.fromEntries(formData);
-        const json = JSON.stringify(object);
-        result.style.display = "block";
-        result.style.color = "#111111";
-        result.innerHTML = "Sending inquiry...";
-
-        fetch('https://web3forms.com/submit', {
-          method: 'POST',
-          headers: {
-            'Content-Type': 'application/json',
-            'Accept': 'application/json'
-          },
-          body: json
-        })
-        .then(async (response) => {
-          let json = await response.json();
-          if (response.status == 200) {
-            result.style.color = "#15803d";
-            result.innerHTML = "Thank you! Your inquiry has been sent to the LUF Secretariat.";
-            form.reset();
-          } else {
-            result.style.color = "#b91c1c";
-            result.innerHTML = json.message || "Something went wrong. Please email us directly.";
-          }
-        })
-        .catch(error => {
-          result.style.color = "#b91c1c";
-          result.innerHTML = "Network error. Please try again or email us directly.";
-        });
-      });
-    </script>
 </body>
 </html>
