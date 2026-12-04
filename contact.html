@@ -119,34 +119,38 @@
     </nav>
 
     <main class="contact-section">
-        <h2>Get in Touch</h2>
-        <p class="contact-subtitle">We invite you to visit our Secretariat office or send a direct inquiry below for partnership, research, or community coordination.</p>
+  <h2>Get in Touch</h2>
+      <p class="contact-subtitle">We invite you to visit our Secretariat office or send a direct inquiry below for partnership, research, or community coordination.</p>
 
-        <div class="contact-grid">
-            <!-- Left Column: Auto-Flagged Inquiry Form -->
-            <form class="contact-form" id="luf-contact-form" action="https://api.web3forms.com" method="POST">
-                <input type="hidden" name="access_key" value="f6cacbd6-ca20-4564-9f80-67772dff0357">
-                <input type="hidden" name="subject" value="[LUF WEBSITE INQUIRY] New Message from Contact Page">
-                <input type="hidden" name="from_name" value="LUF Network Website">
-                <input type="hidden" name="cc" value="solidaritykenya@yahoo.com">
-                <input type="checkbox" name="botcheck" style="display: none;">
+      <div class="contact-grid"> 
+    <form class="contact-form" id="luf-contact-form" action="https://formsubmit.co/solidaritykenya@gmail.com" method="POST" enctype="multipart/form-data">
+            <input type="hidden" name="_subject" value="[LUF WEBSITE INQUIRY] New Message with Document">
+            <input type="hidden" name="_template" value="table">
+            <input type="hidden" name="_captcha" value="true">
+            <input type="text" name="_honey" style="display:none">
 
-                <input type="text" name="name" placeholder="Name" required>
-                <input type="email" name="email" placeholder="Email" required>
-                <select name="inquiry_category" required>
-                    <option value="" disabled selected>Select Inquiry Category</option>
-                    <option value="Partnership & Consortium">Partnership &amp; Consortium</option>
-                    <option value="Donor / Grant Due Diligence">Donor / Grant Due Diligence</option>
-                    <option value="Community / Field Support">Community / Field Support</option>
-                    <option value="General Inquiry">General Inquiry</option>
-                </select>
-                <textarea name="message" placeholder="Message" required></textarea>
-                <button type="submit" class="submit-btn">Submit</button>
-                <div id="form-result"></div>
-            </form>
+            <input type="text" name="name" placeholder="Name" required>
+            <input type="email" name="email" placeholder="Email" required>
+            <select name="inquiry_category" required>
+              <option value="" disabled selected>Select Inquiry Category</option>
+              <option value="Partnership & Consortium">Partnership &amp; Consortium</option>
+              <option value="Donor / Grant Due Diligence">Donor / Grant Due Diligence</option>
+              <option value="Community / Field Support">Community / Field Support</option>
+              <option value="General Inquiry">General Inquiry</option>
+            </select>
+            <textarea name="message" placeholder="Message" required></textarea>
+            
+            <div style="text-align: left; font-size: 0.85rem; color: var(--text-muted);">
+              <label for="doc-upload" style="display: block; margin-bottom: 0.3rem; font-weight: 600; color: var(--text-dark);">Attach Document (Optional &ndash; PDF, DOC, DOCX, max 5MB):</label>
+              <input type="file" id="doc-upload" name="attachment" accept=".pdf,.doc,.docx,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document">
+            </div>
 
-            <!-- Center Column: Embedded Map (Shaurimoyo, Nairobi) -->
-            <div class="map-wrapper">
+            <button type="submit" class="submit-btn">Submit</button>
+          </form>
+
+
+        <!-- Center Column: Embedded Map (Shaurimoyo, Nairobi) -->
+        <div class="map-wrapper">
                 <iframe
                     title="Local Urban Forum Network Location - Shaurimoyo, Nairobi"
          src="https://google.com/maps?q=Shaurimoyo,+Nairobi,+Kenya&output=embed"
@@ -181,42 +185,6 @@
     </footer>
 </div>
 
-<script>
-  const form = document.getElementById('luf-contact-form');
-    const result = document.getElementById('form-result');
 
-    form.addEventListener('submit', function(e) {
-        e.preventDefault();
-        const formData = new FormData(form);
-        const object = Object.fromEntries(formData);
-        const json = JSON.stringify(object);
-        result.style.color = '#0056b3';
-        result.innerHTML = 'Sending your message...';
-
-        fetch('https://api.web3forms.com/submit', {
-            method: 'POST',
-            headers: {
-                'Content-Type': 'application/json',
-                'Accept': 'application/json'
-            },
-            body: json
-        })
-        .then(async (response) => {
-            let data = await response.json();
-            if (response.status == 200) {
-                result.style.color = '#15803d';
-                result.innerHTML = 'Thank you! Your message has been received by the LUF Network Secretariat.';
-                form.reset();
-            } else {
-                result.style.color = '#b91c1c';
-                result.innerHTML = data.message || 'Submission failed. Please try again or email us directly.';
-            }
-        })
-        .catch(() => {
-            result.style.color = '#b91c1c';
-            result.innerHTML = 'Network error. Please check your connection and try again.';
-        });
-    });
-</script>
 </body>
 </html>
