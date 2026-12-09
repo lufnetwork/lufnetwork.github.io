@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Media Library &amp; Field Archive | Local Urban Forum Network (LUF Network)</title>
+  <meta name="description" content="Official photo archive, downloadable institutional briefs, and video dispatches from Local Urban Forum Network (LUF Network) across Kenya." />
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f8fafc;
+      color: #1e293b;
+      line-height: 1.65;
+    }
+    a, p, h1, h2, h3 {
+      overflow-wrap: break-word;
+      word-wrap: break-word;
+    }
+    nav {
+      background-color: #0f172a;
+      padding: 14px 20px;
+      text-align: center;
+      border-bottom: 3px solid #0f766e;
+    }
+    nav a {
+      color: #f8fafc;
+      text-decoration: none;
+      margin: 0 11px;
+      font-size: 14px;
+      font-weight: 600;
+      display: inline-block;
+      padding: 4px 0;
+    }
+    nav a:hover, nav a.active {
+      color: #5eead4;
+      border-bottom: 2px solid #5eead4;
+    }
+    .hero-banner {
+      background: linear-gradient(135deg, #0f172a 0%, #0f766e 100%);
+      color: #ffffff;
+      padding: 44px 20px;
+      text-align: center;
+    }
+    .hero-banner h1 {
+      margin: 0 0 10px 0;
+      font-size: 30px;
+      font-weight: 800;
+    }
+    .hero-banner p {
+      max-width: 740px;
+      margin: 0 auto;
+      font-size: 16px;
+      color: #e2e8f0;
+    }
+    main {
+      max-width: 1020px;
+      margin: 32px auto;
+      padding: 0 20px;
+    }
+    .section-heading {
+      color: #0f172a;
+      border-left: 5px solid #0f766e;
+      padding-left: 14px;
+      margin: 36px 0 18px 0;
+      font-size: 22px;
+    }
+    .media-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 22px;
+    }
+    .media-card {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.04);
+      display: flex;
+      flex-direction: column;
+    }
+    .media-card img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      display: block;
+    }
+    .media-card-body {
+      padding: 18px;
+      flex-grow: 1;
+    }
+    .media-tag {
+      display: inline-block;
+      background: #ecfdf5;
+      color: #065f46;
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding: 3px 8px;
+      border-radius: 4px;
+      margin-bottom: 8px;
+    }
+    .media-card h3 {
+      margin: 0 0 8px 0;
+      font-size: 17px;
+      color: #0f172a;
+    }
+    .media-card p {
+      margin: 0;
+      font-size: 14px;
+      color: #475569;
+    }
+    .doc-box {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-left: 5px solid #0f766e;
+      border-radius: 8px;
+      padding: 20px;
+      margin-bottom: 16px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+    }
+    .doc-btn {
+      display: inline-block;
+      background: #0f766e;
+      color: #ffffff;
+      font-weight: 700;
+      font-size: 13px;
+      padding: 10px 16px;
+      border-radius: 6px;
+      text-decoration: none;
+    }
+    footer {
+      margin-top: 48px;
+      padding: 24px 20px;
+      border-top: 1px solid #cbd5e1;
+      text-align: center;
+      font-size: 13px;
+      color: #64748b;
+    }
+    @media (max-width: 600px) {
+      .hero-banner { padding: 32px 16px; }
+      .hero-banner h1 { font-size: 24px; }
+      .doc-btn { display: block; width: 100%; text-align: center; }
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About Us</a>
+    <a href="management.html">Management</a>
+    <a href="projects.html">Our Projects</a>
+    <a href="creative-practice.html">Creative Practice</a>
+    <a href="stories.html">Our Stories</a>
+    <a href="media.html" class="active">Media Library</a>
+    <a href="partners.html">Partners &amp; Synergy</a>
+    <a href="advocacy.html">Live Advocacy</a>
+    <a href="contact.html">Contact Us</a>
+  </nav>
+
+  <header class="hero-banner">
+    <h1>📸 Official Media Library &amp; Field Archive</h1>
+    <p>
+      Verified field photography, downloadable institutional capability dossiers, and video dispatches from Local Urban Forum Network’s ward-level operations across Kenya.
+    </p>
+  </header>
+
+  <main>
+
+    <!-- 1. FIELD PHOTO ARCHIVE -->
+    <h2 class="section-heading">1. Field Photography &amp; Press Briefings</h2>
+    <div class="media-grid">
+
+      <article class="media-card">
+        <img src="director-press-workshop.jpg" alt="LUF Network Director addressing community members and press during a UACA 2011 governance workshop" />
+        <div class="media-card-body">
+          <span class="media-tag">Governance &amp; Press Briefing</span>
+          <h3>Community &amp; Media Dialogue on UACA 2011 Participation</h3>
+          <p>LUF Network’s Director engaging grassroots delegates and broadcast journalists during a participatory governance workshop in Nairobi.</p>
+        </div>
+      </article>
+
+      <article class="media-card">
+        <img src="circular-sorting.jpg" alt="Circular economy waste sorting and plastic aggregation in informal settlements" />
+        <div class="media-card-body">
+          <span class="media-tag">Circular Economy &amp; Waste Recovery</span>
+          <h3>Ward-Level Sorting Hub &amp; Polymer Aggregation</h3>
+          <p>Informal waste-picker collectives and Capacity Building Teams (CBTs) sorting post-consumer plastics (PET, HDPE, PP) for verifiable off-take.</p>
+        </div>
+      </article>
+
+      <article class="media-card">
+        <img src="civic-governance-forum.jpg" alt="Community delegates participating in an urban civic governance forum" />
+        <div class="media-card-body">
+          <span class="media-tag">Participatory Appraisals (PAs)</span>
+          <h3>Ward-Level Civic Governance &amp; Public Accountability Forum</h3>
+          <p>Residents and neighborhood responder teams presenting grassroots diagnostic priorities under the Urban Areas and Cities Act (UACA 2011).</p>
+        </div>
+      </article>
+
+      <article class="media-card">
+        <img src="civic-baraza-notes.jpg" alt="Field documentation and Participatory Appraisal notes from a community baraza" />
+        <div class="media-card-body">
+          <span class="media-tag">Mtaa Digital Ledger &amp; Field Audit</span>
+          <h3>Grassroots Baraza Documentation &amp; Action Planning</h3>
+          <p>Live field notes and community-verified action matrices captured during ward-level barazas for Mtaa Digital Ledger auditing.</p>
+        </div>
+      </article>
+
+    </div>
+
+    <!-- 2. INSTITUTIONAL DOCUMENTS & PDF BRIEFINGS -->
+    <h2 class="section-heading">2. Institutional Documents &amp; Downloadable Briefs</h2>
+
+    <div class="doc-box">
+      <div>
+        <span class="media-tag">Donor &amp; Consortium Dossier</span>
+        <h3 style="margin: 0 0 4px 0; font-size: 17px; color: #0f172a;">Consolidated Institutional Capability Statement (2026)</h3>
+        <p style="margin: 0; font-size: 14px; color: #475569;">Full overview of LUF Network’s 9-Pillar delivery tracks, Participatory Appraisals (PAs), CBTs, and Mtaa Digital Ledger accountability.</p>
+      </div>
+      <a href="partners.html#capability-statement" class="doc-btn">View Online Dossier &rarr;</a>
+    </div>
+
+    <div class="doc-box">
+      <div>
+        <span class="media-tag">PDF Repository Ready</span>
+        <h3 style="margin: 0 0 4px 0; font-size: 17px; color: #0f172a;">Field Reports &amp; UACA 2011 Policy Submissions</h3>
+        <p style="margin: 0; font-size: 14px; color: #475569;">Upload PDF reports to <code>media/documents/</code> in GitHub and link directly to their filenames here for instant partner downloads.</p>
+      </div>
+      <a href="projects.html" class="doc-btn">Explore Field Ledger &rarr;</a>
+    </div>
+
+    <!-- 3. VIDEO & BROADCAST DISPATCHES -->
+    <h2 class="section-heading">3. Video &amp; Broadcast Dispatches</h2>
+    <p style="font-size: 14px; color: #475569; margin-bottom: 16px;">
+      To keep mobile loading fast across Android devices, videos are hosted via YouTube embeds. Once you upload a workshop or press clip to YouTube, paste its embed link into the slot below.
+    </p>
+    <div class="media-grid">
+      <article class="media-card">
+        <div style="height: 200px; background: #0f172a; color: #f8fafc; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 20px; text-align: center;">
+          <span style="font-size: 28px; margin-bottom: 8px;">🎬</span>
+          <strong style="font-size: 15px;">YouTube Video Dispatch Slot</strong>
+          <span style="font-size: 12px; color: #94a3b8; margin-top: 4px;">Paste your YouTube embed link here when ready</span>
+        </div>
+        <div class="media-card-body">
+          <span class="media-tag">Field Documentation</span>
+          <h3>Participatory Appraisals &amp; Youth Digital Bookkeeping</h3>
+          <p>Highlights from ward-level community forums, clinical referral coordination, and youth civic-tech workshops.</p>
+        </div>
+      </article>
+    </div>
+
+  </main>
+
+  <footer>
+    &copy; 2026 Local Urban Forum Network (LUF Network) &bull; P.O. Box 34899-00100, Nairobi, Kenya &bull; <a href="index.html" style="color: #0f766e; text-decoration: none;">Return to Home</a>
+  </footer>
+
+</body>
+</html>
