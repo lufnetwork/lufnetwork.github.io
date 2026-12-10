@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://lufnetwork.github.io/</loc></url>
+  <url><loc>https://lufnetwork.github.io/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://lufnetwork.github.io/about.html</loc></url>
   <url><loc>https://lufnetwork.github.io/management.html</loc></url>
   <url><loc>https://lufnetwork.github.io/projects.html</loc></url>
@@ -8,9 +8,9 @@
   <url><loc>https://lufnetwork.github.io/creative-practice.html</loc></url>
   <url><loc>https://lufnetwork.github.io/stories.html</loc></url>  
 <url><loc>https://lufnetwork.github.io/media.html</loc></url>  
-  <url><loc>https://lufnetwork.github.io/advocacy.html</loc></url> 
+  <url><loc>https://lufnetwork.github.io/advocacy.html</loc><lastmod>2026-12-10</lastmod></url> 
   <url><loc>https://lufnetwork.github.io/contact.html</loc></url>
-  <url><loc>https://lufnetwork.github.io/mtaa-ledger.html</loc></url>
+  <url><loc>https://lufnetwork.github.io/mtaa-ledger.html</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://lufnetwork.github.io/nairobi-evidence.html</loc></url>
   <url><loc>https://lufnetwork.github.io/sauti-za-shaurimoyo.html</loc></url>
 </urlset>
